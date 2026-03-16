@@ -1,0 +1,2 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+export const MainSplitLayout = ({ sidebar, center, right }) => (_jsxs("div", { className: "flex min-h-screen flex-col bg-[#F8FAFB] text-ink lg:h-screen lg:flex-row", children: [sidebar, _jsxs("main", { className: "grid min-w-0 flex-1 grid-cols-1 gap-4 p-4 lg:grid-cols-12", children: [_jsx("section", { className: "min-w-0 lg:col-span-7", children: center }), _jsx("section", { className: "min-w-0 lg:col-span-5", children: right })] })] }));

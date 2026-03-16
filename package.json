@@ -1,0 +1,12 @@
+{
+  "name": "legalmind-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.9.0",
+  "scripts": {
+    "dev": "pnpm -r --filter ./client... dev",
+    "build": "pnpm -r --filter ./client... build",
+    "test": "pnpm -r --filter ./client... test",
+    "lint": "pnpm -r --filter ./client... lint"
+  }
+}

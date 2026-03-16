@@ -1,0 +1,11 @@
+{
+  "name": "@legalmind/server",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "uvicorn src.main:app --reload",
+    "start": "uvicorn src.main:app",
+    "test": "python3 -m pytest",
+    "lint": "python3 -m py_compile $(find server/src -name '*.py')"
+  }
+}

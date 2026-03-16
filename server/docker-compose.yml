@@ -1,0 +1,25 @@
+version: "3.9"
+services:
+  postgres:
+    image: postgres:16
+    container_name: legalmind-postgres
+    environment:
+      POSTGRES_DB: legalmind
+      POSTGRES_USER: legalmind
+      POSTGRES_PASSWORD: legalmind
+    ports:
+      - "5432:5432"
+    volumes:
+      - legalmind_postgres_data:/var/lib/postgresql/data
+
+  qdrant:
+    image: qdrant/qdrant:v1.14.1
+    container_name: legalmind-qdrant
+    ports:
+      - "6333:6333"
+    volumes:
+      - legalmind_qdrant_data:/qdrant/storage
+
+volumes:
+  legalmind_postgres_data:
+  legalmind_qdrant_data:
